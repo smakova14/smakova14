@@ -21,5 +21,4 @@
 ---
 
 ### 📫 Контакты:
-*   **Telegram:** [@variacccii](https://t.me)
 *   **Email:** berrrtish@gmail.com
